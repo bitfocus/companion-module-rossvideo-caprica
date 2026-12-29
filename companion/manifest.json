@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "rossvideo-caprica",
+	"name": "rossvideo-caprica",
+	"shortname": "Caprica",
+	"description": "Fires custom controls on Ross Video Caprica, part of OverDrive",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-rossvideo-caprica.git",
+	"bugs": "https://github.com/bitfocus/companion-module-rossvideo-caprica/issues",
+	"maintainers": [
+		{
+			"name": "Noah Callaway",
+			"email": "noah@thecallaways.net"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Ross Video",
+	"products": ["Caprica"],
+	"keywords": ["OverDrive", "RossTalk"]
+}
